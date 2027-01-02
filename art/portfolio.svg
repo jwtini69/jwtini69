@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="90" viewBox="0 0 156 30" shape-rendering="crispEdges" role="img"><title>PORTFOLIO</title><style>
+@keyframes glint{0%,75%,100%{opacity:1}80%{opacity:.15}90%{opacity:.56}}
+@keyframes hover{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes blink{0%,44%,48%,90%,94%,100%{transform:scaleY(1)}46%,92%{transform:scaleY(.1)}}
+@keyframes wag{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+@keyframes train{from{transform:translateX(-70px)}to{transform:translateX(514px)}}
+@keyframes side{50%{transform:translateX(3px)}}
+@keyframes ray{0%{transform:translate(130px,-60px);opacity:0}5%{opacity:1}23%,100%{transform:translate(-110px,50px);opacity:0}}
+.g{animation:glint 3.8s steps(3) infinite}.h{animation:hover 3s steps(4) infinite}.v{animation:hover 2.2s steps(3) -1s infinite}
+.eyes{animation:blink 6s steps(2) infinite;transform-box:fill-box;transform-origin:center}
+.tail{animation:wag 4s steps(8) infinite;transform-box:fill-box;transform-origin:left bottom}
+.rail{animation:train 22s steps(584) infinite -9s}.side{animation:side 1.4s steps(3) infinite}
+.ray{animation:ray 10s linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.rail{transform:translateX(150px)}.ray{opacity:0}}
+</style><defs></defs><g transform="translate(0 0) scale(1)" ><path d="M3 0H153V3H156V27H153V30H3V27H0V3H3Z" fill="#100c2a" stroke="none" stroke-width="1"/></g><g transform="translate(2 2) scale(1)" ><path d="M2 0H150V2H152V24H150V26H2V24H0V2H2Z" fill="#ffcd55" stroke="none" stroke-width="1"/></g><g transform="translate(3 3) scale(1)" ><path d="M2 0H148V2H150V21H148V23H2V21H0V2H2Z" fill="#100c2a" stroke="none" stroke-width="1"/></g><g transform="translate(16 7) scale(1)" ><path d="M0 1h16v12H0ZM2 3v8h12V3Z" fill="#ffcd55" stroke="none" stroke-width="1"/><path fill="#100c2a" d="M2 3h12v8h-12z" /><path d="M4 5l3 2 -3 2M8 9h4" fill="none" stroke="#ffcd55" stroke-width="1.3"/><g transform="translate(24 12) scale(0.011000 -0.011000)" fill="#ffcd55"><path transform="translate(0)" d="M0 125V1000H750V875H875V500H750V375H250V125ZM250 500H625V875H250Z"/><path transform="translate(1000)" d="M125 125V250H0V875H125V1000H750V875H875V250H750V125ZM250 250H625V875H250Z"/><path transform="translate(2000)" d="M0 125V1000H750V875H875V500H625V375H750V250H875V125H500V250H375V375H250V125ZM250 500H500V625H625V875H250Z"/><path transform="translate(3000)" d="M375 125V875H125V1000H875V875H625V125Z"/><path transform="translate(4000)" d="M0 125V1000H875V875H250V625H750V500H250V125Z"/><path transform="translate(5000)" d="M125 125V250H0V875H125V1000H750V875H875V250H750V125ZM250 250H625V875H250Z"/><path transform="translate(6000)" d="M125 125V1000H375V250H875V125Z"/><path transform="translate(7000)" d="M125 125V250H375V875H125V1000H875V875H625V250H875V125Z"/><path transform="translate(8000)" d="M125 125V250H0V875H125V1000H750V875H875V250H750V125ZM250 250H625V875H250Z"/></g></g></svg>
